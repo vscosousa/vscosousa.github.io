@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+      }
+
+      .container {
+        text-align: center;
+        padding: 20px;
+        background: white;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+      }
+
+      p {
+        font-size: 1.2em;
+        margin-bottom: 1em;
+      }
+
+      a {
+        text-decoration: none;
+        color: #007bff;
+        font-weight: bold;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .search-bar {
+        margin-top: 20px;
+      }
+
+      .search-bar input {
+        padding: 10px;
+        width: 80%;
+        max-width: 400px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+
+      .search-bar button {
+        padding: 10px 20px;
+        border: none;
+        background-color: #007bff;
+        color: white;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .search-bar button:hover {
+        background-color: #0056b3;
+      }
+
+      .image-container {
+        margin-top: 20px;
+      }
+
+      a.button {
+        display: inline-flex; /* Change from inline-block to inline-flex */
+        justify-content: center; /* Center horizontally */
+        align-items: center; /* Center vertically */
+        position: relative;
+        height: 50px;
+        padding: 0 30px;
+        border: 2px solid #000;
+        background: #e8e8e8;
+        user-select: none;
+        white-space: nowrap;
+        transition: all .05s linear;
+        font-family: inherit;
+        text-decoration: none;
+        color: inherit;
+      }
+
+      a.button:before, a.button:after {
+        content: "";
+        position: absolute;
+        background: #e8e8e8;
+        transition: all .2s linear;
+      }
+
+      a.button:before {
+        width: calc(100% + 6px);
+        height: calc(100% - 16px);
+        top: 8px;
+        left: -3px;
+      }
+
+      a.button:after {
+        width: calc(100% - 16px);
+        height: calc(100% + 6px);
+        top: -3px;
+        left: 8px;
+      }
+
+      a.button:hover {
+        cursor: crosshair;
+      }
+
+      a.button:active {
+        transform: scale(0.95);
+      }
+
+      a.button:hover:before {
+        height: calc(100% - 32px);
+        top: 16px;
+      }
+
+      a.button:hover:after {
+        width: calc(100% - 32px);
+        left: 16px;
+      }
+
+      a.button span {
+        font-size: 15px;
+        z-index: 3;
+        position: relative;
+        font-weight: 600;
+        display: flex; /* Add flex display */
+        justify-content: center; /* Center horizontally */
+        align-items: center; /* Center vertically */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="assets/404/404-image.png" alt="Page not found image" style="max-width: 50%; height: auto;" />
+      <div class="center">
+        <a href="/" class="button">
+          <span> Go to Home Page </span>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
