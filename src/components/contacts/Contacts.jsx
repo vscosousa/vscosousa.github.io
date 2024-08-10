@@ -17,6 +17,9 @@ export const Contacts = () => {
         <a href="https://www.linkedin.com/in/vscosousa/">/vscosousa</a>
         </p>
       </div>
+      <div className={styles.contactItem}>
+        <p>"The only way to do great work is to love what you do." - Steve Jobs</p>
+      </div>
     </div>
   );
 };
