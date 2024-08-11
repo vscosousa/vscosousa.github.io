@@ -1,14 +1,16 @@
 import styles from "./App.module.css";
+import { Navbar } from './components/navbar/Navbar';
+import { About } from "./components/about/About";
 import { Contacts } from "./components/contacts/Contacts";
-import { Navbar } from './components/navbar/Navbar'
 
 function App() {
   return (
     <div className={styles.app}>
-      <Navbar/>
-      <Contacts/>
+      <Navbar />
+      <About />
+      <Contacts />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
