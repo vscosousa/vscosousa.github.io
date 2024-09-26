@@ -4,7 +4,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--color-bg);
+  background-color: transparent;
+  top: 0;
+  z-index: 1000;
+  position: relative;
 }
 
 .logo {

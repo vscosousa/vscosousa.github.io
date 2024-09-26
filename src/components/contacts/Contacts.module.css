@@ -20,7 +20,7 @@
 
 .wrapper .icon {
   position: relative;
-  background: #fff;
+  background: #e4cc61;
   border-radius: 50%;
   margin: 10px;
   width: 50px;
@@ -39,8 +39,8 @@
   position: absolute;
   top: 0;
   font-size: 14px;
-  background: #fff;
-  color: #fff;
+  background: #e4cc61;
+  color: #e4cc61;
   padding: 5px 8px;
   border-radius: 5px;
   box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
@@ -54,7 +54,7 @@
   content: "";
   height: 8px;
   width: 8px;
-  background: #fff;
+  background: #e4cc61;
   bottom: -3px;
   left: 50%;
   transform: translate(-50%) rotate(45deg);

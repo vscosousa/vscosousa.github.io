@@ -15,8 +15,11 @@
   "dependencies": {
     "@fontsource/outfit": "^5.0.13",
     "@fontsource/roboto": "^5.0.14",
+    "animate.css": "^4.1.1",
     "react": "^18.3.1",
+    "react-animate-on-scroll": "^2.1.9",
     "react-dom": "^18.3.1",
+    "react-vertical-timeline-component": "^3.6.0",
     "vscosousa.github.io": "file:"
   },
   "devDependencies": {
