@@ -1,12 +1,23 @@
-:root{
-    /* Colors */
-    --color-text: #ffffff; /* White */
-    --color-primary: #ff6347; /* Tomato */
-    --color-secondary: #4682b4; /* Steel Blue */
-    --color-dark: #000000; /* Black */
-    --color-bg: #141414; /* Light Coral */
-    --color-yellow: #e4cc61; /* Yellow */
-    
-    /* Fonts */
-    --font-primary: 'Roboto', sans-serif;
-}
+:root {
+    /* Light mode */
+    --color-text: #1f2937;         /* Cinza escuro (Slate-800) */
+    --color-bg: #f8f9fa;           /* Branco suave */
+    --color-surface: #ffffff;      /* Branco puro para cartões */
+    --color-border: #d1d5db;       /* Cinza claro */
+    --color-primary: #3b82f6;      /* Azul padrão */
+    --color-secondary: #60a5fa;    /* Azul claro */
+    --color-muted: #6b7280;        /* Cinza médio */
+    --font-primary: 'Outfit', sans-serif;
+  }
+  
+  html.dark {
+    /* Dark mode */
+    --color-text: #f3f4f6;         /* Branco suave */
+    --color-bg: #0f172a;           /* Azul escuro (Slate-900) */
+    --color-surface: #1e293b;      /* Azul acinzentado (Slate-800) */
+    --color-border: #334155;       /* Borda escura */
+    --color-primary: #60a5fa;      /* Azul claro */
+    --color-secondary: #3b82f6;    /* Azul padrão */
+    --color-muted: #9ca3af;        /* Cinza claro */
+  }
+  

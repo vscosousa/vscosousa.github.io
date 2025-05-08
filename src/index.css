@@ -1,21 +1,32 @@
+@import "./vars.css";
+
+/* Reset + fonte */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
   font-family: "Outfit", Arial, Helvetica, sans-serif;
-
   scroll-behavior: smooth;
 }
 
+/* Aplica o tema globalmente */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-yellow);
+  background: var(--color-primary);
   border-radius: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-dark);
+  background: var(--color-surface); /* adaptável ao tema */
 }

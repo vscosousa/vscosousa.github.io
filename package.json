@@ -15,10 +15,18 @@
   "dependencies": {
     "@fontsource/outfit": "^5.0.13",
     "@fontsource/roboto": "^5.0.14",
+    "@theme-toggles/react": "^4.1.0",
     "animate.css": "^4.1.1",
+    "framer-motion": "^12.7.4",
+    "i18next": "^25.0.0",
+    "i18next-http-backend": "^3.0.2",
+    "lucide-react": "^0.501.0",
+    "next-themes": "^0.4.6",
     "react": "^18.3.1",
     "react-animate-on-scroll": "^2.1.9",
     "react-dom": "^18.3.1",
+    "react-i18next": "^15.4.1",
+    "react-icons": "^5.5.0",
     "react-vertical-timeline-component": "^3.6.0",
     "vscosousa.github.io": "file:"
   },
